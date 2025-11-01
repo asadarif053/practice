@@ -1,2 +1,2 @@
 # practice
-this change is from branch 1
+Resolved with final content
